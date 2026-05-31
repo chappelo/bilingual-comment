@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "bilingual-comment",
+  "version": "0.1.0",
+  "description": "Adds bilingual translations to code comments. Write comments in your primary language, run one command, and get a translated comment line inserted below every comment in the file or across the entire repo.",
+  "author": {
+    "name": "Josh Chappelow",
+    "email": "jdchappelow@gmail.com"
+  },
+  "repository": "https://github.com/jchappelow/bilingual-comment-skill",
+  "skills": [
+    "./bilingual-comment"
+  ]
+}
