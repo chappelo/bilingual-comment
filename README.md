@@ -15,17 +15,8 @@ No copy-pasting. No switching tools.
 ## Installation
 
 ```bash
-cp -r bilingual-comment ~/.claude/skills/
+claude plugin install bilingual-comment
 ```
-
-Or clone and symlink:
-
-```bash
-git clone https://github.com/jchappelow/bilingual-comment-skill
-ln -s "$(pwd)/bilingual-comment-skill/bilingual-comment" ~/.claude/skills/bilingual-comment
-```
-
-Restart Claude Code after installing.
 
 ## Usage
 
@@ -164,6 +155,3 @@ See [language-codes.md](./bilingual-comment/references/language-codes.md). Commo
 | `ar` | Arabic |
 | `hi` | Hindi |
 
-## Status
-
-Submitted for [Claude Code Verified](https://claude.ai/code) review.
